@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use nexconf-cyber in your research, please cite the software as below. Cite Prof. Jianying Zhou’s ranking separately if you use its data."
+type: software
+title: "nexconf-cyber: A Cyber Security Conference Submission Planner"
+authors:
+  - family-names: "Aung"
+    given-names: "Yan Lin"
+    orcid: "https://orcid.org/0000-0001-7640-2821"
+repository-code: "https://github.com/ylaung-uod/nexconf-cyber"
+url: "https://github.com/ylaung-uod/nexconf-cyber"
+license: MIT
+abstract: >-
+  nexconf-cyber helps researchers compare cyber security conference calls for
+  papers, submission rounds, registration deadlines, venues and paper formats.
+  It provides a portable skill and a Microsoft 365 Copilot agent. The MIT
+  licence covers original project material, not the conference ranking.
+keywords:
+  - cyber security
+  - research software
+  - conference submissions
+  - calls for papers

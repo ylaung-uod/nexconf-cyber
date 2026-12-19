@@ -1,0 +1,47 @@
+nexconf-cyber: A Cyber Security Conference Submission Planner
+Microsoft 365 Copilot • Agent Builder setup
+
+Unzip this kit on your computer. It is not an app upload or a knowledge source.
+No personal skill installation is needed. You do need permission to create
+an agent and to use public web search in your university account.
+
+1. In Microsoft 365 Copilot select New agent → Skip to configure.
+2. Name: nexconf-cyber. Copy description.txt into Description.
+   Copy all of instructions.txt into Instructions, including the title key
+   and the last row (WISTP). Do not expand the abbreviations yourself or
+   attach the files as knowledge. The list is built in.
+3. In Knowledge turn on Search all websites. Leave work sources, connectors,
+   actions and extra tools off. Do not add the ranking site or a skills ZIP.
+4. Optional: upload icon.png. Copy each heading and matching question from
+   suggested-prompts.txt into a separate starter prompt. Ignore the # marks.
+5. In Try it ask: “List CCS, AsiaCCS and SOUPS by rank, without deadlines.”
+   Expect three distinct venues: ACM CCS (3), ACM AsiaCCS (11) and
+   USENIX-SOUPS (U). U means listed but unranked. Check that each table
+   is followed by the ranking credit to Prof. Jianying Zhou.
+   Then ask for SAC deadlines. Check the official call is for Selected Areas
+   in Cryptography, not the ACM Symposium on Applied Computing.
+6. Ask: “Show all 2027 PETS and USENIX Security submission cycles, including
+   closed rounds. Can a new author still submit? Link each official call.”
+   Check the links, earlier registration deadlines, time zones and round count.
+   A date with * is historical, not a forecast. Never rely on an uncited date.
+7. Select Create for your own use. Start a new conversation with the saved
+   agent and repeat the comparison. Do not share with the organisation unless
+   authorised to do so.
+
+No New agent? Ask your administrator about Agent Builder. Web search blocked?
+Do not rely on a current schedule. Provide public official CFP text for a
+limited review, or ask your administrator about web access. If a search returns
+only a preview, mark the deadline unverified. Do not upload unpublished research.
+
+For a future catalogue update replace the Instructions field with the complete
+new version. A saved copy does not synchronise with the repository.
+
+See agent-guide.png for a visual walkthrough and PRIVACY.txt before use.
+MIT covers original project material only. Prof. Jianying Zhou’s ranking is
+used with permission, not relicensed. Keep the credit with the results.
+See LICENSE and THIRD_PARTY_NOTICES.md.
+
+Microsoft guidance:
+https://learn.microsoft.com/en-us/plugins/agent-builder-build-agents
+https://learn.microsoft.com/en-us/plugins/agent-builder-add-knowledge
+https://learn.microsoft.com/en-us/copilot/manage/manage-agents-copilot-chat
